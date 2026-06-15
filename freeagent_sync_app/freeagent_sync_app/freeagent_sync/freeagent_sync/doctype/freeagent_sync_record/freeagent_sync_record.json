@@ -1,0 +1,70 @@
+{
+  "doctype": "DocType",
+  "name": "FreeAgent Sync Record",
+  "module": "FreeAgent Sync",
+  "engine": "InnoDB",
+  "autoname": "hash",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "Accounts Manager",
+      "read": 1
+    }
+  ],
+  "fields": [
+    {
+      "fieldname": "external_type",
+      "fieldtype": "Data",
+      "label": "External Type",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "external_id",
+      "fieldtype": "Data",
+      "label": "External ID",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "erp_doctype",
+      "fieldtype": "Data",
+      "label": "ERP DocType",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "erp_name",
+      "fieldtype": "Dynamic Link",
+      "options": "erp_doctype",
+      "label": "ERP Document",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "last_checksum",
+      "fieldtype": "Data",
+      "label": "Last Checksum",
+      "read_only": 1
+    },
+    {
+      "fieldname": "last_synced_on",
+      "fieldtype": "Datetime",
+      "label": "Last Synced On",
+      "read_only": 1
+    },
+    {
+      "fieldname": "last_status",
+      "fieldtype": "Select",
+      "label": "Last Status",
+      "options": "Success\nSkipped\nError",
+      "read_only": 1
+    }
+  ]
+}

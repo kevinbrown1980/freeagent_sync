@@ -1,0 +1,42 @@
+{
+  "doctype": "DocType",
+  "name": "FreeAgent Sync Log",
+  "module": "FreeAgent Sync",
+  "engine": "InnoDB",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 1
+    },
+    {
+      "role": "Accounts Manager",
+      "read": 1
+    }
+  ],
+  "fields": [
+    {
+      "fieldname": "level",
+      "fieldtype": "Select",
+      "label": "Level",
+      "options": "INFO\nWARNING\nERROR",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "message",
+      "fieldtype": "Data",
+      "label": "Message",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "payload",
+      "fieldtype": "Long Text",
+      "label": "Payload",
+      "read_only": 1
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "doctype": "DocType",
+  "name": "FreeAgent Sync Settings",
+  "module": "FreeAgent Sync",
+  "is_single": 1,
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "Accounts Manager",
+      "read": 1,
+      "write": 1
+    }
+  ],
+  "fields": [
+    {
+      "fieldname": "enabled",
+      "fieldtype": "Check",
+      "label": "Enabled",
+      "default": "0"
+    },
+    {
+      "fieldname": "section_api",
+      "fieldtype": "Section Break",
+      "label": "FreeAgent API"
+    },
+    {
+      "fieldname": "freeagent_base_url",
+      "fieldtype": "Data",
+      "label": "FreeAgent Base URL",
+      "default": "https://api.freeagent.com",
+      "reqd": 1
+    },
+    {
+      "fieldname": "client_id",
+      "fieldtype": "Data",
+      "label": "Client ID",
+      "reqd": 1
+    },
+    {
+      "fieldname": "client_secret",
+      "fieldtype": "Password",
+      "label": "Client Secret",
+      "reqd": 1
+    },
+    {
+      "fieldname": "refresh_token",
+      "fieldtype": "Password",
+      "label": "Refresh Token",
+      "reqd": 1
+    },
+    {
+      "fieldname": "access_token",
+      "fieldtype": "Password",
+      "label": "Access Token"
+    },
+    {
+      "fieldname": "token_expires_at",
+      "fieldtype": "Datetime",
+      "label": "Token Expires At",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_sync",
+      "fieldtype": "Section Break",
+      "label": "Sync Controls"
+    },
+    {
+      "fieldname": "sync_contacts",
+      "fieldtype": "Check",
+      "label": "Sync Contacts",
+      "default": "1"
+    },
+    {
+      "fieldname": "sync_estimates",
+      "fieldtype": "Check",
+      "label": "Sync Estimates",
+      "default": "1"
+    },
+    {
+      "fieldname": "sync_invoices",
+      "fieldtype": "Check",
+      "label": "Sync Invoices",
+      "default": "1"
+    },
+    {
+      "fieldname": "submit_after_sync",
+      "fieldtype": "Check",
+      "label": "Submit Invoices After Sync",
+      "default": "0"
+    },
+    {
+      "fieldname": "due_date_from_freeagent",
+      "fieldtype": "Check",
+      "label": "Use Due Date From FreeAgent",
+      "default": "1"
+    },
+    {
+      "fieldname": "last_remote_updated_at",
+      "fieldtype": "Data",
+      "label": "Last Remote Updated At",
+      "read_only": 1
+    },
+    {
+      "fieldname": "last_sync_on",
+      "fieldtype": "Datetime",
+      "label": "Last Sync On",
+      "read_only": 1
+    },
+    {
+      "fieldname": "last_tested_on",
+      "fieldtype": "Datetime",
+      "label": "Last Tested On",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_erp",
+      "fieldtype": "Section Break",
+      "label": "ERPNext Defaults"
+    },
+    {
+      "fieldname": "company",
+      "fieldtype": "Link",
+      "options": "Company",
+      "label": "Company",
+      "reqd": 1
+    },
+    {
+      "fieldname": "default_customer_group",
+      "fieldtype": "Link",
+      "options": "Customer Group",
+      "label": "Default Customer Group",
+      "reqd": 1
+    },
+    {
+      "fieldname": "default_territory",
+      "fieldtype": "Link",
+      "options": "Territory",
+      "label": "Default Territory",
+      "reqd": 1
+    },
+    {
+      "fieldname": "default_item_code",
+      "fieldtype": "Link",
+      "options": "Item",
+      "label": "Default Item Code",
+      "reqd": 1
+    },
+    {
+      "fieldname": "default_receivable_account",
+      "fieldtype": "Link",
+      "options": "Account",
+      "label": "Default Receivable Account",
+      "reqd": 1
+    },
+    {
+      "fieldname": "default_income_account",
+      "fieldtype": "Link",
+      "options": "Account",
+      "label": "Default Income Account",
+      "reqd": 1
+    },
+    {
+      "fieldname": "default_cost_center",
+      "fieldtype": "Link",
+      "options": "Cost Center",
+      "label": "Default Cost Center",
+      "reqd": 1
+    }
+  ]
+}

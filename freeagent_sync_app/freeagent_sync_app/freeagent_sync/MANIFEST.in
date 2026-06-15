@@ -1,0 +1,2 @@
+
+recursive-include freeagent_sync *.json *.py *.js *.html *.css *.md
